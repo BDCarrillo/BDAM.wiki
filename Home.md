@@ -1,3 +1,26 @@
 Welcome to the BDAM wiki!
 
-### Player messages:
+### Accessing the menu
+Drag your primary assembler to the hotbar and select "Open Assembler Menu".  This hotkey will be your primary entry to the assembler menu itself.
+
+### Using the menu
+-Auto: Turns automatic control on/off.  Note that the assembler cannot be in cooperative mode to enable automatic control
+-Summary: Shows a summary of the entire inventory of the current grid
+-Add (WIP): Adds items to the build list
+-Add All: Adds all BPs that an assembler can build to the build list
+-Clear All: Clears the current build list
+
+### Build list menu
+-The Build to Qty and Grind to Qty boxes are left or right clickable to increment/decrement values.  The nearby X will clear the current value
+-Ctrl + click changes by 10
+-Shift + click changes by 100
+-Shift + Ctrl + click changes by 1000
+-Inv: shows the current amount in cargo boxes, connectors, and assemblers
+-Pri: left or right click to change priority.  Priority 1 items are attempted first, followed by 2, then 3
+-Del: deletes the entire item type from the build list
+
+### Player messages
+BDAM will send chat notifications to the owning player of an assembler for the following events:
+-Input inventory jammed (only after BDAM tries several times to clear it)
+-Output inventory jammed
+-Missing materials
