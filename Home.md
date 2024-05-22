@@ -14,7 +14,8 @@ Drag your primary assembler to the hotbar and select "Open Assembler Menu".  Thi
 
 -Clear All: Clears the current build list
 
-### Build list menu
+### Build list
+
 -The Build to Qty and Grind to Qty boxes are left or right clickable to increment/decrement values.  The nearby X will clear the current value
 
 -Ctrl + click changes by 10
