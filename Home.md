@@ -31,6 +31,9 @@ Drag your primary assembler to the hotbar and select "Open Assembler Menu".  Thi
 
 ### Player messages
 BDAM will send chat notifications to the owning player of an assembler for the following events:
+
 -Input inventory jammed (only after BDAM tries several times to clear it)
+
 -Output inventory jammed
+
 -Missing materials
