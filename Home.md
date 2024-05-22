@@ -6,7 +6,7 @@ Drag your primary assembler to the hotbar and select "Open Assembler Menu".  Thi
 ### Using the menu
 -Auto: Turns automatic control on/off.  Note that the assembler cannot be in cooperative mode to enable automatic control
 
--Summary: Shows a summary of the entire inventory of the current grid
+-Summary: Shows a summary of the entire inventory of the current grid and any missing materials
 
 -Add (WIP): Adds items to the build list
 
