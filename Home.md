@@ -8,7 +8,7 @@ Drag your primary assembler to the hotbar and select "Open Assembler Menu".  Thi
 
 -Summary: Shows a summary of the entire inventory of the current grid and any missing materials
 
--Add (WIP): Adds items to the build list
+-Add: Shows a scrollable list of buildable BPs.  Click the checkboxes then "Add" again to add those items.  To cancel, make no selections and click "Add" or click the "X"
 
 -Add All: Adds all BPs that an assembler can build to the build list
 
