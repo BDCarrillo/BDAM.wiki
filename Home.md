@@ -6,6 +6,8 @@ Drag your primary assembler to the hotbar and select "Open Assembler Menu".  Thi
 ### Using the menu
 -Auto: Turns automatic control on/off.  Note that the assembler cannot be in cooperative mode to enable automatic control
 
+-Msg: Shows who will get notified of jams/missing materials.  Options are OWNer, FACtion, or OFF.
+
 -Summary: Shows a summary of the entire inventory of the current grid and any missing materials
 
 -Add: Shows a scrollable list of buildable BPs.  Click the checkboxes then "Add" again to add those items.  To cancel, make no selections and click "Add" or click the "X"
@@ -31,10 +33,12 @@ Drag your primary assembler to the hotbar and select "Open Assembler Menu".  Thi
 -Del: deletes the entire item type from the build list
 
 ### Player messages
-BDAM will send chat notifications to the owning player of an assembler for the following events:
+BDAM will send chat notifications to the selected player(s), based on the Msg option, of an assembler for the following events:
 
 -Input inventory jammed (only after BDAM tries several times to clear it)
 
 -Output inventory jammed
 
 -Missing materials
+
+-Inaccessible components (such as items queued to be disassembled, but aren't reachable by the assembler)
