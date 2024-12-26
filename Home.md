@@ -42,3 +42,7 @@ BDAM will send chat notifications to the selected player(s), based on the Msg op
 -Missing materials
 
 -Inaccessible components (such as items queued to be disassembled, but aren't reachable by the assembler)
+
+### Extra logging for troubleshooting (recommended only to be used in SP testing)
+- Type "/bdam log" in chat to cycle logging on
+- The BDAM log can be found at "%AppData%\Roaming\SpaceEngineers\Storage\3195249208.sbm_Assembler"
