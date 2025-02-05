@@ -4,6 +4,8 @@ Welcome to the BDAM wiki!
 Drag your primary assembler to the hotbar and select "Open Assembler Menu".  This hotkey will be your primary entry to the assembler menu itself.
 
 ### Using the menu
+-Max Queue:  Sets the max number of items to be ordered for assembly/disassembly per check.  Left or right clickable to increment/decrement value, modifiable with shift, control, or shift + control.
+
 -Auto: Turns automatic control on/off.  Note that the assembler cannot be in cooperative mode to enable automatic control
 
 -Msg: Shows who will get notified of jams/missing materials.  Options are OWNer, FACtion, or OFF.
