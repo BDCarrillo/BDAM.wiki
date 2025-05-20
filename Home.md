@@ -3,7 +3,7 @@ Welcome to the BDAM wiki!
 ### New Terminal Options
 In the terminal you will see the following:
 - BDAM Auto Queue Control:  This enables or disables queue management (as set in the menu) for this assembler
-- BDAM Master Mode:  This designates the selected assembler as the "Master" (more info here)
+- BDAM Master Mode:  This designates the selected assembler as the "Master" (more info [here](https://github.com/BDCarrillo/BDAM/wiki/Master-&-Helper-Functionality))
 - BDAM Helper Mode:  This designates the selected assembler as a "Helper"
 - Show Inventory Summary:  Will open a window that shows a summary of the inventory on the grid
 - Export Queue:  Exports current queue management settings to Custom Data
